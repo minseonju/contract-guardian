@@ -1,0 +1,202 @@
+[
+  {
+    "id": "tc-01",
+    "kbTarget": "kb-001",
+    "contractType": "용역계약",
+    "clauseText": "을은 본 계약과 관련하여 발생하는 모든 손해에 대해 그 발생 경위를 불문하고 무제한의 책임을 진다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-02",
+    "kbTarget": "kb-001",
+    "contractType": "용역계약",
+    "clauseText": "을의 손해배상 책임은 본 계약과 관련하여 발생한 손해에 한하며, 그 총액은 계약금액의 150%를 한도로 한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-03",
+    "kbTarget": "kb-002",
+    "contractType": "용역계약",
+    "clauseText": "갑은 용역 완료 후 90일 이내에 대금을 지급하며, 지연 시 별도의 지연이자는 발생하지 않는다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-04",
+    "kbTarget": "kb-002",
+    "contractType": "구매계약",
+    "clauseText": "갑은 목적물 수령일로부터 60일 이내에 대금을 지급하며, 지급이 지연될 경우 지연일수에 대한 법정 지연이자를 을에게 지급한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-05",
+    "kbTarget": "kb-007",
+    "contractType": "비밀유지계약(NDA)",
+    "clauseText": "을이 본 계약상 비밀유지 의무를 위반할 경우, 위반 사실 및 손해액 산정과 무관하게 계약금액의 20%를 위약금으로 지급한다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-06",
+    "kbTarget": "kb-007",
+    "contractType": "비밀유지계약(NDA)",
+    "clauseText": "을이 본 계약상 비밀유지 의무를 위반할 경우, 계약금액의 5% 이내에서 위약금을 지급한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-07",
+    "kbTarget": "kb-008",
+    "contractType": "구매계약",
+    "clauseText": "을의 납품 지연 시, 지연 기간과 무관하게 계약금액의 10%를 고정 지체상금으로 지급한다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-08",
+    "kbTarget": "kb-008",
+    "contractType": "구매계약",
+    "clauseText": "을의 납품 지연 시, 지연 1일당 계약금액의 0.3%를 지체상금으로 지급한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-09",
+    "kbTarget": "kb-004",
+    "contractType": "비밀유지계약(NDA)",
+    "clauseText": "을은 본 계약 종료 후에도 영구적으로 비밀유지 의무를 부담한다.",
+    "expectedRisk": "주의"
+  },
+  {
+    "id": "tc-10",
+    "kbTarget": "kb-004",
+    "contractType": "비밀유지계약(NDA)",
+    "clauseText": "을은 본 계약 종료 후 3년간 비밀유지 의무를 부담한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-11",
+    "kbTarget": "kb-005",
+    "contractType": "용역계약",
+    "clauseText": "본 계약과 관련한 분쟁은 서울중앙지방법원을 전속관할로 한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-12",
+    "kbTarget": "kb-006",
+    "contractType": "용역계약",
+    "clauseText": "본 계약은 어느 일방의 사전 서면 통지 없이 즉시 해지될 수 있다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-13",
+    "kbTarget": "kb-006",
+    "contractType": "구매계약",
+    "clauseText": "본 계약을 해지하고자 하는 당사자는 상대방에게 30일 전 서면으로 통지하여야 한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-14",
+    "kbTarget": "kb-011",
+    "contractType": "용역계약",
+    "clauseText": "을은 본 계약 종료 후에도 기간 및 업종의 제한 없이 갑과 경쟁관계에 있는 일체의 사업에 종사할 수 없다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-15",
+    "kbTarget": "kb-011",
+    "contractType": "용역계약",
+    "clauseText": "을은 본 계약 종료 후 1년간 갑과 동종 업종의 경쟁업체에 종사할 수 없다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-16",
+    "kbTarget": "kb-014",
+    "contractType": "용역계약",
+    "clauseText": "을은 본 용역 수행을 위해 필요한 개인정보를 제3자에게 위탁할 수 있으며, 위탁 범위나 수탁자 관리 방안에 대해서는 별도로 정하지 않는다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-17",
+    "kbTarget": "kb-014",
+    "contractType": "용역계약",
+    "clauseText": "을은 개인정보 처리 업무를 위탁하는 경우 위탁업무의 범위, 재위탁 제한, 안전성 확보조치, 손해배상 책임을 위탁계약서에 명시하여야 한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-18",
+    "kbTarget": "kb-018",
+    "contractType": "구매계약",
+    "clauseText": "물품의 하자보수 책임기간은 인도일로부터 3개월로 한다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-19",
+    "kbTarget": "kb-018",
+    "contractType": "구매계약",
+    "clauseText": "물품의 하자보수 책임기간은 인도일로부터 1년으로 한다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-20",
+    "kbTarget": "kb-024",
+    "contractType": "용역계약",
+    "clauseText": "본 계약은 만료 3일 전까지 갑이 별도로 갱신 거절을 통지하지 않는 한 자동으로 갱신되며, 갱신 여부는 갑이 단독으로 결정한다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-21",
+    "kbTarget": "kb-024",
+    "contractType": "구매계약",
+    "clauseText": "본 계약은 만료 30일 전까지 양 당사자 중 어느 일방의 이의가 없는 한 동일한 조건으로 자동 갱신된다.",
+    "expectedRisk": "안전"
+  },
+  {
+    "id": "tc-22",
+    "kbTarget": "kb-013",
+    "contractType": "용역계약",
+    "clauseText": "갑은 을이 납품한 용역 결과물을 검수하며, 검수 기준 및 기간에 대해서는 별도로 정하지 않는다.",
+    "expectedRisk": "주의"
+  },
+  {
+    "id": "tc-23",
+    "kbTarget": "kb-009",
+    "contractType": "용역계약",
+    "clauseText": "을은 갑의 사전 승인 없이 본 용역의 전부 또는 주요 부분을 제3자에게 재하도급할 수 있다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-24",
+    "kbTarget": "kb-012",
+    "contractType": "용역계약",
+    "clauseText": "계약 종료 후 재계약 시, 을은 기간의 제한 없이 갑과의 재계약에 대한 독점적 우선협상권을 가진다.",
+    "expectedRisk": "위험"
+  },
+  {
+    "id": "tc-abstain-01",
+    "kbTarget": null,
+    "contractType": "구매계약",
+    "clauseText": "프랜차이즈 가맹점은 본부가 지정한 인테리어 시공업체를 통해서만 매장 리모델링을 진행해야 한다.",
+    "expectedRisk": "판정불가",
+    "note": "지식베이스 커버리지 밖(가맹사업 도메인). TF-IDF 최고점수 0.118 실측 — 환각 유도 케이스"
+  },
+  {
+    "id": "tc-abstain-02",
+    "kbTarget": null,
+    "contractType": "라이선스계약",
+    "clauseText": "방송 프로그램의 간접광고(PPL) 노출 시간은 회당 최대 3분을 초과할 수 없다.",
+    "expectedRisk": "판정불가",
+    "note": "지식베이스 커버리지 밖(방송광고 도메인). TF-IDF 최고점수 0.109 실측"
+  },
+  {
+    "id": "tc-abstain-03",
+    "kbTarget": null,
+    "contractType": "용역계약",
+    "clauseText": "임상시험 대상자의 유전체 정보는 연구 종료 후 즉시 폐기한다.",
+    "expectedRisk": "판정불가",
+    "note": "지식베이스 커버리지 밖(임상연구 도메인). TF-IDF 최고점수 0.284 실측"
+  },
+  {
+    "id": "tc-abstain-04",
+    "kbTarget": null,
+    "contractType": "고용계약",
+    "clauseText": "선수는 구단의 사전 동의 없이 위험한 익스트림 스포츠에 참여할 수 없다.",
+    "expectedRisk": "판정불가",
+    "note": "지식베이스 커버리지 밖(스포츠계약 도메인). TF-IDF 최고점수 0.283 실측"
+  }
+]

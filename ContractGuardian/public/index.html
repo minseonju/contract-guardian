@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contract Guardian - 계약서 위험조항 검토 Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="lb-opening" aria-hidden="true">
+    <div class="lb-book">
+      <div class="lb-page-under">
+        <div class="lb-under-seal">審</div>
+        <div class="lb-under-title">Contract Guardian</div>
+        <div class="lb-under-sub">계약서 위험조항 검토</div>
+      </div>
+      <div class="lb-cover">
+        <div class="lb-cover-frame">
+          <p class="lb-cover-kicker">法務 檢討 補助</p>
+          <h2 class="lb-cover-title">Contract<br/>Guardian</h2>
+          <p class="lb-cover-sub">契約書 危險條項 檢討</p>
+          <span class="lb-cover-seal">印</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div id="cg-root">
+    <header>
+      <h1>Contract Guardian</h1>
+      <p class="tag">계약서 위험조항 검토 · RAG 기반 근거제시 프로토타입</p>
+    </header>
+
+    <div class="cg-tabs">
+      <button class="cg-tab-btn active" data-tab="single">단일 조항 분석</button>
+      <button class="cg-tab-btn" data-tab="batch">계약서 전체 업로드</button>
+      <button class="cg-tab-btn" data-tab="history">승인 이력</button>
+    </div>
+
+    <div id="cg-tab-single" class="cg-tab-panel">
+      <main class="cg-single-layout">
+        <section class="cg-panel" id="cg-input-panel">
+          <div class="cg-input-row">
+            <div class="cg-input-col-narrow">
+              <label class="cg-label" for="cg-type">계약 유형</label>
+              <select id="cg-type">
+                <option value="용역계약">용역계약</option>
+                <option value="구매계약">구매계약</option>
+                <option value="비밀유지계약(NDA)">비밀유지계약(NDA)</option>
+                <option value="고용계약">고용계약</option>
+                <option value="라이선스계약">라이선스계약</option>
+              <option value="임대차계약">임대차계약</option>
+              </select>
+              <button class="cg-btn" id="cg-analyze">조항 분석하기</button>
+              <button class="cg-btn cg-btn-secondary" id="cg-analyze-react">ReAct 모드로 분석 (실험)</button>
+              <p class="cg-note" id="cg-kb-note">지식베이스를 참조하여 분석합니다 (데모용).</p>
+            </div>
+            <div class="cg-input-col-wide">
+              <label class="cg-label" for="cg-clause">검토할 조항 붙여넣기</label>
+              <textarea id="cg-clause" placeholder="예: 을은 본 계약과 관련하여 발생하는 모든 손해에 대해 그 발생 경위를 불문하고 무제한의 책임을 진다.">을은 본 계약과 관련하여 발생하는 모든 손해에 대해 그 발생 경위를 불문하고 무제한의 책임을 진다.</textarea>
+            </div>
+          </div>
+        </section>
+
+        <div class="cg-result-chat-row">
+          <section class="cg-panel" id="cg-result-panel">
+            <p class="cg-empty">왼쪽에서 조항을 입력하고 분석하기를 누르면<br />위험도 판정과 근거, 대안 문구가 여기에 표시됩니다.</p>
+          </section>
+
+          <section class="cg-panel" id="cg-chat-panel">
+            <p class="cg-empty">조항을 먼저 분석하면<br />이 판단에 대해 AI에게 추가로 질문할 수 있습니다.</p>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <div id="cg-tab-batch" class="cg-tab-panel" style="display:none">
+      <section class="cg-panel cg-panel-wide">
+        <label class="cg-label" for="cg-file">계약서 파일 (PDF, DOCX, TXT)</label>
+        <input type="file" id="cg-file" accept=".pdf,.docx,.txt" />
+
+        <label class="cg-label" for="cg-batch-type">계약 유형</label>
+        <select id="cg-batch-type">
+          <option value="용역계약">용역계약</option>
+          <option value="구매계약">구매계약</option>
+          <option value="비밀유지계약(NDA)">비밀유지계약(NDA)</option>
+          <option value="고용계약">고용계약</option>
+          <option value="라이선스계약">라이선스계약</option>
+              <option value="임대차계약">임대차계약</option>
+        </select>
+
+        <button class="cg-btn" id="cg-batch-analyze">전체 계약서 분석하기</button>
+        <p class="cg-note" id="cg-batch-note">조항을 "제N조" 패턴 등으로 자동 분리하여 순차적으로 일괄 분석합니다 (최대 20개).</p>
+      </section>
+
+      <div id="cg-batch-results"></div>
+    </div>
+
+    <div id="cg-tab-history" class="cg-tab-panel" style="display:none">
+      <section class="cg-panel cg-panel-wide">
+        <button class="cg-btn" id="cg-history-refresh">이력 새로고침</button>
+        <p class="cg-note" id="cg-history-backend-note"></p>
+      </section>
+      <div id="cg-history-stats"></div>
+      <div id="cg-history-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

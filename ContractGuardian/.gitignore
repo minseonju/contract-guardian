@@ -1,0 +1,13 @@
+# 비밀정보
+.env
+
+# 의존성
+node_modules/
+
+# 런타임 생성 데이터 (승인 이력·분석 캐시)
+data/history.json
+data/analysis_cache.json
+src/services/history.db
+
+# OS 부산물
+.DS_Store

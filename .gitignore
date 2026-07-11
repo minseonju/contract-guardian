@@ -1,0 +1,6 @@
+.env
+node_modules/
+.DS_Store
+data/analysis_cache.json
+data/history.json
+src/services/history.db
